@@ -1,0 +1,9 @@
+{
+  "name": "electromagneticsVolOneTextbook",
+  "family": "latex",
+  "title": "Electromagnetics Vol. 1",
+  "author": "Steven W. Ellingson",
+  "license": "CC BY-SA 4.0",
+  "siteUrl": "https://quadriviumpress.com/electromagneticsVolOneTextbook/",
+  "repositoryUrl": "https://github.com/QuadriviumPress/electromagneticsVolOneTextbook"
+}
